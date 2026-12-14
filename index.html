@@ -86,8 +86,10 @@
     footer{border-top:1px solid var(--line);padding-block:1.4rem;color:var(--muted);font-size:.9rem}
     .foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
     #legacy-easter-egg{display:flex;align-items:center;margin-left:auto}
-    .secret-trigger,.secret-close{min-width:2.75rem;min-height:2.75rem;border:1px solid var(--line);background:var(--white);color:var(--green);border-radius:.5rem;cursor:pointer}
-    .secret-trigger::before{content:"✦";font-size:.95rem}
+    .secret-close{min-width:2.75rem;min-height:2.75rem;border:1px solid var(--line);background:var(--white);color:var(--green);border-radius:.5rem;cursor:pointer}
+    .secret-trigger{display:grid;place-items:center;min-width:2.75rem;min-height:2.75rem;padding:0;border:0;border-radius:.5rem;background:transparent;cursor:pointer}
+    .secret-trigger::before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:#738477}
+    .secret-trigger:hover::before,.secret-trigger:focus-visible::before{background:var(--green)}
     .secret-message{position:fixed;z-index:3;bottom:1rem;right:1rem;width:min(25rem,calc(100% - 2rem));padding:1rem 4rem 1rem 1rem;border:1px solid var(--line);background:var(--white);color:var(--ink);border-radius:.7rem}
     .secret-close{position:absolute;top:.5rem;right:.5rem}
     @media(max-width:50rem){
