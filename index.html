@@ -89,7 +89,7 @@
     .secret-close{min-width:2.75rem;min-height:2.75rem;border:1px solid var(--line);background:var(--white);color:var(--green);border-radius:.5rem;cursor:pointer}
     .secret-trigger{display:grid;place-items:center;min-width:2.75rem;min-height:2.75rem;padding:0;border:0;border-radius:.5rem;background:transparent;cursor:pointer}
     .secret-trigger::before{content:"";width:5px;height:5px;border-radius:50%;background:#738477;opacity:.44;animation:footer-dot-pulse 18s ease-in-out infinite}
-    @keyframes footer-dot-pulse{0%,80%,100%{opacity:.44}90%{opacity:.95}}
+    @keyframes footer-dot-pulse{0%,82%,86%,90%,100%{opacity:.44}84%,88%{opacity:.95}}
     .secret-trigger.found::before{animation:none}
     .secret-trigger:hover::before,.secret-trigger:focus-visible::before{animation:none;background:var(--green);opacity:1}
     @media(prefers-reduced-motion:reduce){.secret-trigger::before{animation:none}}
